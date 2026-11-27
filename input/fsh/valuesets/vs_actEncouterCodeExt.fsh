@@ -1,7 +1,8 @@
-ValueSet: VSActEncounterCodeExtended
-Id: VSActEncounterCodeExtended
-Title: "Valueset ActEncounterCodeExtended"
-Description: "Estensione di ActEncounterCode con il codice TC per Teleconsulto"
+ValueSet: VsClassEncounterTeleconsulto
+Id: VsClassEncounterTelevisita
+Title: "Classe Encounter Televisita"
+Description: "ValueSet che limita la classificazione dell'incontro (Encounter.class) ai soli valori ammessi nel contesto della telemedicina: VR (visita virtuale/remota) e HH (assistenza domiciliare)."
+* ^status = #draft
 * ^experimental = false
-* include codes from valueset http://terminology.hl7.org/ValueSet/v3-ActEncounterCode
-* include codes from system CustomEncounterType
+* http://terminology.hl7.org/CodeSystem/v3-ActCode#VR "virtual"
+* http://terminology.hl7.org/CodeSystem/v3-ActCode#HH "home health"

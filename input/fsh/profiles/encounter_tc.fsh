@@ -18,7 +18,7 @@ Description: "Profilo dell'Encounter utilizzato nel contesto del Teleconsulto"
 
 * class ^short = "Classe assistenziale dell'incontro."
 * class ^definition = "Classificazione dell'incontro con il paziente., come ad esempio ambulatorio (paziente esterno), ricovero, emergenza, assistenza sanitaria a domicilio o altri, a causa delle variazioni locali."
-* class from VSActEncounterCodeExtended //TODO: Verificare se è necessario aggiungere ulteriori codici specifici per il contesto del teleconsulto
+* class from VsClassEncounterTeleconsulto
 
 * priority ^short = "Priorità dell'incontro di teleconsulto."
 * priority ^definition = "Indica la priorità della richiesta."
@@ -30,7 +30,11 @@ Description: "Profilo dell'Encounter utilizzato nel contesto del Teleconsulto"
 * basedOn ^short = "Richiesta che ha avviato il teleconsulto."
 * basedOn ^definition = "La richiesta che questa prestazione soddisfa."
 
-* type ^short = "Disciplina"
+* appointment only Reference(AppointmentTeleconsulto)
+* appointment ^short = "Appuntamento da cui è partita l'incontro."
+* appointment ^definition = "L'appuntamento prenotato da cui ha avuto origine il teleconsulto."
+
+* type ^short = "Disciplina specialistica del teleconsulto"
 * type ^definition = "Disciplina specialistica ambulatoriale."
 * type from ValueSet_specialita_PractitionerRole (required)
 

@@ -10,6 +10,7 @@ Alias: $icd-9-cm                = http://hl7.org/fhir/sid/icd-9-cm
 Alias: $uri                               = urn:ietf:rfc:3986
 Alias: $mimeType                = urn:ietf:bcp:13
 Alias: $aic = http://hl7.it/fhir/teleconsulto/CodeSystem/aifa-aic
+Alias: $catalogoNazionalePrestazioni = http://hl7.it/fhir/teleconsulto/CodeSystem/CsCatalogoNazionalePrestazioni
 
 // --- Estensioni FHIR core ---
 Alias: $iso21090-ADXP-streetName     = http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-streetName

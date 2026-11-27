@@ -5,6 +5,8 @@ Title: "Appointment - Relazione di Teleconsulto"
 Description: "Profilo utilizzato nell'ambito della relazione collaborativa di teleconsulto per indicare la data di presa in carico e di pianificazione della consulenza."
 Usage: #example
 * id = "938977bc-b40e-4f2f-b0c7-9c98b3141d54"
+* identifier.system = "http://hl7.it/fhir/teleconsulto/sid/codiceCUP"
+* identifier.value = "CUP-2026-06-16-002"
 * status = #fulfilled 
 * basedOn = Reference(ServiceRequestRelazioneTCexample) 
 * participant[0].actor = Reference(PractitionerRoleConsultato)
@@ -173,7 +175,7 @@ Usage: #example
 * id = "1f0c9a0f-7659-44f7-8f39-65ecb2d7cf9b"
 * status = #final
 * code = $loinc#80615-8
-* valueCodeableConcept = CodesystemCatalogoNazionalePrestazioni#89.01.L	"VISITA PNEUMOLOGICA DI CONTROLLO. Incluso: eventuale rilevazione incruenta della saturazione arteriosa"
+* valueCodeableConcept = $catalogoNazionalePrestazioni#89.01.L "VISITA PNEUMOLOGICA DI CONTROLLO. Incluso: eventuale rilevazione incruenta della saturazione arteriosa"
 * effectiveDateTime = "2026-06-17T09:50:00+02:00"
 * subject = Reference(PatientExample)
 * performer = Reference(PractitionerRoleConsultato)

@@ -88,6 +88,7 @@ Description: "Profilo della ServiceRequest utilizzata per la Richiesta di Teleco
 
 * occurrence[x] ^short = "Proposta di slot temporale per la presa in carico del teleconsulto."
 
+* authoredOn 1..1
 * authoredOn ^short = "Data compilazione della ricetta da parte del medico."
 
 * requester 1..

@@ -31,6 +31,7 @@ Description: "Profilo della Composition utilizzata nel contesto della Richiesta 
 * attester contains legalAuthenticator 1..1
 * attester[legalAuthenticator].mode = #legal (exactly)
 * attester[legalAuthenticator].time 1..
+* attester[legalAuthenticator].time ^short = "Data e ora della firma del referto."
 * attester[legalAuthenticator].party 1..
 * attester[legalAuthenticator].party only Reference(PractitionerRoleTeleconsulto or PractitionerTeleconsulto)
 

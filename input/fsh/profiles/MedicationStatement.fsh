@@ -6,7 +6,7 @@ Title: "MedicationStatement Telemedicina"
 Description: "Profilo della MedicationStatement utilizzato nel contesto del Teleconsulto"
 * ^status = #draft
 
-* medicationCodeableConcept from VsAic (required)
+* medicationCodeableConcept from VsAic (extensible)
 * medicationReference only Reference(MedicationTeleconsulto)
 
 // Subject must be Telemedicina patient

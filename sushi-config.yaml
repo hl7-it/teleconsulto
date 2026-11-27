@@ -243,7 +243,7 @@ groups:
     - ValueSet/vs-modalita-TC
     - ValueSet/vs-tipologia-accesso-TC
     - ValueSet/vsTipologiaDocumentale
-    - ValueSet/VSActEncounterCodeExtended
+    - ValueSet/VsClassEncounterTelevisita
     - ValueSet/vsTipoIdentificatore
     - ValueSet/vs-tipo-ricetta
     - ValueSet/vsspecialityPractitionerRole
@@ -269,7 +269,7 @@ groups:
     - CodeSystem/cs-tipo-ricetta
     - CodeSystem/csspecialityPractitionerRole
     - CodeSystem/branca-prestazione
-    - CodeSystem/csCatalogoNazionalePrestazioni
+    - CodeSystem/CsCatalogoNazionalePrestazioni
     - CodeSystem/cs-mds-esenzioni
     - CodeSystem/CodesystemMinisteroSaluteASL
     - CodeSystem/minsan-hsp

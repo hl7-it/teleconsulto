@@ -156,6 +156,8 @@ Title: "Appointment - Richiesta di Teleconsulto con priorità media"
 Description: "Profilo utilizzato nell'ambito della richiesta di teleconsulto per indicare la priorità"
 Usage: #example
 * id = "68f7f0c2-ffa4-4a23-bd17-265166685cc0"
+* identifier.system = "http://hl7.it/fhir/teleconsulto/sid/codiceCUP"
+* identifier.value = "CUP-2026-06-17-001"
 * status = #proposed
 * start = "2026-06-17T09:30:00+02:00"
 * end = "2026-06-17T09:51:00+02:00"

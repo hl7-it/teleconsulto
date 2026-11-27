@@ -3,7 +3,8 @@ Parent: Appointment
 Id: AppointmentTeleconsulto
 Description: "Profilo di Appointment utilizzato nel contesto del Teleconsulto"
 * ^status = #draft
-* ^date = "2023-10-18T12:01:35+02:00"
+
+* identifier 1..
 * identifier ^short = "Codice CUP della prenotazione"
 * identifier ^definition = "Elemento di tipo identifier contenente gli identificativi univoci della risorsa."
 

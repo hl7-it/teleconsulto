@@ -7,7 +7,7 @@ Description: "Profilo base della MedicationRequest utilizzato nel contesto del T
 * intent = #proposal
 * intent ^definition = "Scopo della request"
 
-* medicationCodeableConcept from VsAic (required)
+* medicationCodeableConcept from VsAic (extensible)
 * medicationReference only Reference(MedicationTeleconsulto)
 
 * subject only Reference(PatientTeleconsulto)
